@@ -1,0 +1,14 @@
+
+http_port: 8107
+api_token: "tok"
+checks:
+  - name: Котёл_1
+    type: tcp
+    host: 127.0.0.1
+    port: 9107
+    interval: 60
+  - name: Камера Склад
+    type: tcp
+    host: 127.0.0.1
+    port: 9108
+    interval: 60
